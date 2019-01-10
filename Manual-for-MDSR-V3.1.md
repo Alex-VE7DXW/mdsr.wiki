@@ -10,7 +10,7 @@ By Alex Schwarz, VE7DXW, (c) 2009-2014                      Canada
 e-mail: alexschwarz@telus.net
 homepage: http://users.skynet.be/myspace/mdsr
 
-MDSR/DADP Support and discussion Group: http://groups.yahoo.com/group/mdsr/
+MDSR/DADP Support and discussion Group: https://groups.io/g/MDSRadio
 
 
 FREEWARE
@@ -724,7 +724,7 @@ After all the settings in the audio control are completed, the MDSR can be start
 
 Congratulations! Now the MDSR and the BiLIF are working. Please follow the instructions and tune the MDSR for best performance. We hope that you will have a great experience with the digital filtering and de- and modulation. If you have any questions or recommendations regarding this software or would like to get involved, please join us at the Yahoo user group at: 
 
-http://groups.yahoo.com/group/mdsr/
+https://groups.io/g/MDSRadio
 
 Thank you for using the MDSR and please tell your friends about this project.
 
