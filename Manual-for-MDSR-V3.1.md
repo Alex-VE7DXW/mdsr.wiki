@@ -5,7 +5,7 @@ MDSR Software Manual V3.1
 
 
 
-By Alex Schwarz, VE7DXW, (c) 2009-2014                      Canada
+By Alex Schwarz, VE7DXW, (c) 2009-2019                      Canada
 
 e-mail: alexschwarz@telus.net
 homepage: http://users.skynet.be/myspace/mdsr
